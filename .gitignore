@@ -1,0 +1,9 @@
+# Local generated experiment artifacts (historical tracked files retained)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.RData
+.Rhistory
+.Rproj.user/
+/output/
